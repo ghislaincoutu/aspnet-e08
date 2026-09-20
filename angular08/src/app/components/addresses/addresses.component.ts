@@ -28,7 +28,8 @@ export class AddressesComponent {
     this.service.getAll().subscribe({
       next: data => {
         console.log('getAll retourne :', data);
-        this.addresses10 = data;
+        // Tri des adresses par titre.
+        this.addresses10 = data.sort((a, b) => a.title.localeCompare(b.title));
         this.detector10.detectChanges();
       },
       error: err => {
