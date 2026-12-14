@@ -28,8 +28,9 @@ ng generate component components/edit-address --type=component
 À partir du dossier `aspnet-e07/aspnet07`, exécuter les commandes suivantes :
 ```sh
 cd aspnet-e08/aspnet08
-dotnet add package Pomelo.EntityFrameworkCore.MySql --version 8.0.0
-dotnet add package Microsoft.EntityFrameworkCore.Design --version 8.0.0
+dotnet add package MySql.EntityFrameworkCore --version 10.0.12
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 10.0.12
+dotnet list package
 ```
 
 ## Port réservé à l’application aspnet-e08

@@ -8,7 +8,7 @@ echo "Publication des fichiers Angular sur le serveur Web local"
 apply_pause "Appuyer sur la touche [Retour] pour continuer..."
 
 # Source (so)8
-so=/home/dev2607/Documents/XD01/aspnet-e08/angular08/dist/angular08/browser
+so=/home/dev2607/Documents/XD01/NET10/aspnet-e08/angular08/dist/angular08/browser
 # Destination (de)
 de=/var/www/html/d003/aspnet-e08
 
