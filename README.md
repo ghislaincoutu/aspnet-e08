@@ -24,8 +24,14 @@ ng generate component components/addresses --type=component
 ng generate component components/edit-address --type=component
 ```
 
+## Fichiers `.htaccess` à ajouter à l’application Angular publiée sur le serveur Apache
+Dans le sous-répsrtoire `/var/www/html/d003/aspnet-e08`, il faut ajouter un fichier `.htaccess` et inclure la directive suivante :
+```
+FallbackResource /d003/aspnet-e08/index.html
+```
+
 ## Installation des dépendances requises
-À partir du dossier `aspnet-e07/aspnet07`, exécuter les commandes suivantes :
+À partir du dossier `aspnet-e08/aspnet08`, exécuter les commandes suivantes :
 ```sh
 cd aspnet-e08/aspnet08
 dotnet add package MySql.EntityFrameworkCore --version 10.0.12
